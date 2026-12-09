@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Mykhailo Dubravskyi 👋
 
-<!--
-**DuM1h/DuM1h** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd-year Computer Science undergraduate & Software Developer interested in **Natural Language Processing (NLP)** and **Information Retrieval**.
 
-Here are some ideas to get you started:
+- 💼 **Work Experience:** Software Developer (~6 months), building and maintaining a production Retrieval-Augmented Generation (RAG) system with LLM-based query rewriting.
+- 🔬 **Current Project (WIP):** [adaptive-query-rewriting-bench](https://github.com/DuM1h/adaptive-query-rewriting-bench) — an upcoming experimental benchmark comparing query reformulation strategies and latency/accuracy trade-offs in multi-turn RAG.
+- 🎯 **Research Interests:** Query Rewriting, Context-Aware Information Retrieval, Multi-Hop Reasoning, and Efficient RAG Pipelines.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tech Stack & Proficiency
+- **C#** — `●●●○○` `[3/5]` *(OOP, Unity, WinForms/WPF, basic EF Core)*
+- **RAG & LLM Systems** — `●●●○○` `[3/5]` *(Ollama, ChromaDB, Query Rewriting)*
+- **Python** — `●●○○○` `[2/5]` *(Backend API maintenance, virtual environments)*
+- **SQL** — `●●○○○` `[2/5]` *(MS SQL Server, PostgreSQL — basic queries)*
+- **Version Control:** Git, TFS
+
+#### Contact
+- 📧 Email: dumih00@gmail.com
